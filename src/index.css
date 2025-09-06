@@ -1,0 +1,44 @@
+/* 1️⃣ Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&family=Montserrat+Alternates:wght@100..900&display=swap');
+
+/* 2️⃣ Import Tailwind */
+@import "tailwindcss";
+
+/* 3️⃣ Define custom theme variables */
+@theme {
+  /* Fonts */
+  --font-sans: "Montserrat", sans-serif;
+  --font-heading: "Montserrat Alternates", sans-serif;
+  --font-body: "Montserrat", sans-serif;
+
+  /* Colors */
+  --p: #155dfc;   /* primary / dark navy */
+  --s: #3B38A0;   /* secondary / purple-blue */
+  --a1: #FCC61D;  /* accent start / gold */
+  --a2: #C59560;  /* accent end / bronze */
+  --t: #393E46;   /* text primary / dark gray */
+  --ts: #FFFCFB;  /* text secondary / off-white */
+  --bg: #FFFDF6;
+
+  /* Breakpoints */
+  --breakpoint-xxsm: 22.8rem; /* ~365px */
+  --breakpoint-xsm: 39.9rem;  /* ~639px */
+  --breakpoint-3xl: 120rem;
+
+  /* Custom easing */
+  --ease-fluid: cubic-bezier(0.3, 0, 0, 1);
+  --ease-snappy: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    color:var(--p);
+    background-color: var(--bg);
+    margin: 0;
+    padding: 0;
+    
+  }
+
+}
+
